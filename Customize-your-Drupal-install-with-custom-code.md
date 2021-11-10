@@ -1,0 +1,3 @@
+The Illinois Drupal Framework has been architected to allow for extending the framework with additional functionality and styling to meet the specific needs of your website.  There are several ways to go about creating and managing your customizations.
+
+...

@@ -7,6 +7,6 @@ This is the backend documentation for the Illinois Drupal Framework
 
 ## Optional customizations
 * [[Add Shibboleth authentication|Setting-up-Shibboleth-authentication-within-your-Illinois-Framework-Drupal-site]]
-* Customize look and function with local overrides
-* Setup a local development environment
+* [[Customize look and function with local overrides]]
+* [[Setup a local development environment]]
 

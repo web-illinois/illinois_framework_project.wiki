@@ -1,0 +1,5 @@
+The Illinois Drupal Framework project is distributed across 4 required repositories with an additional 2 supplemental repositories:
+* [Project - web-illinois/illinois_framework_project](https://github.com/web-illinois/illinois_framework_project) - Initial project used to configure Composer and install all other repostories.
+* [Profile - web-illinois/illinois_framework_profile](https://github.com/web-illinois/illinois_framework_profile) - Defines which repositories will be installed in this particular installation.  Can be modified to allow local customizations 
+* [Core - web-illinois/illinois_framework_core](https://github.com/web-illinois/illinois_framework_core) - Defines which Drupal modules will be installed in the base install
+* [Theme - web-illinois/illinois_framework_core](https://github.com/web-illinois/illinois_framework_theme) - Defines layout styling and defines content and paragraph types for the base install.

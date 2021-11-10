@@ -1,4 +1,1 @@
-Security updates are regularly released for Drupal and its modules, so it's vital to keep your site updated. To update your code with the latest release of the illinois framework, open the terminal for your site, cd to the directory ~/illinois_framework, and run the following commands:
-
-    composer update --with-all-dependencies --no-dev -o
-    drush updb -y; drush cr; drush ccr; drush config-distro-update -y
+Instructions for pulling the latest changes from the Illinois Drupal Framework are in the [Readme file](https://github.com/web-illinois/illinois_framework_project/blob/1.x/README.md#updating-your-site)

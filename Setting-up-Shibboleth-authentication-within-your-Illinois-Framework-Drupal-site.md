@@ -1,3 +1,15 @@
+## Login Loop Error - updated 1/12/22
+
+We've been seeing some sites with Shibboleth authentication enabled have an issue where after logging in, they keep getting redirected and eventually see an error. The issue seems to come from an update to the simplesamlphp/saml2 library. Downgrading the version to 4.2.4 fixes the error. Do do that, from your project folder, run the command:
+
+```bash
+composer require simplesamlphp/saml2:4.2.4
+```
+
+Clear the cache on your site, and you should be able to log into your site again.
+
+## Instructions to set up Shibboleth authentication
+
 The Illinois Drupal Framework project has coordinated with the cPanel hosting team to make getting Shibboleth authentication as easy as possible.  Follow the steps below after [[installing the framework|Creating-a-cPanel-site-on-web.illinois.edu]] onto your cPanel site.  With the below configuration, any valid user with a NetID will be able to log into your site and automatically create an account. That user will not have any additional permissions such as editing rights. To give that user additional permissions, you will need to find them on the People admin page and assign them a role like administrator or editor.
 
 1. Open up a cPanel Terminal session or SSH into your site

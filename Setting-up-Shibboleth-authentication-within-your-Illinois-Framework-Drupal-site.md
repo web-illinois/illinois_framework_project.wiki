@@ -1,3 +1,6 @@
+## Auto redirect to login - updated 3/4/22
+The 2.1 release includes a plugin that will auto redirect users needing authentication to the login page.  Set this redirection to use the campus Shibboleth login, go to Admin Toolbar -> Configuration -> Basic site settings and update the "Path to user login form" field to "/saml_login". You go directly there using https://<your site>/admin/config/system/site-information.
+
 ## Login Loop Error - updated 1/12/22
 
 We've been seeing some sites with Shibboleth authentication enabled have an issue where after logging in, they keep getting redirected and eventually see an error. The issue seems to come from an update to the simplesamlphp/saml2 library. Downgrading the version to 4.2.4 fixes the error. Do do that, from your project folder, run the command:

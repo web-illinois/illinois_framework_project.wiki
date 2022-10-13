@@ -1,7 +1,21 @@
+## SimpleSAML PHP 1.19 update / PHP 8 - updated 10/13/22
+The release of PHP 8 required the update of SimpleSAMLPHP to version 1.19, which will require changes to the `~/illinois_framework/composer.json` file. First, the login loop error mentioned in the 1/12/22 update below is no longer required. Edit your `composer.json` and remove the line `simplesamlphp/saml2:4.2.4` under the `require` section.
+
+Next, under the `repositories` section of your `composer.json`, you should see a line 
+
+`"url": "/var/simplesamlphp-1.18"`
+
+Change that line to 
+
+`"url": "/var/simplesamlphp-1.19"`
+
+Finally, save the changes to you `composer.json` and [update your website](https://github.com/web-illinois/illinois_framework_project#updating-your-site).
+
 ## Auto redirect to login - updated 3/4/22
 The 2.1 release includes a plugin that will auto redirect users needing authentication to the login page.  Set this redirection to use the campus Shibboleth login, go to Admin Toolbar -> Configuration -> Basic site settings and update the "Path to user login form" field to "/saml_login". You go directly there using https://<your site>/admin/config/system/site-information.
 
 ## Login Loop Error - updated 1/12/22
+** THESE INSTRUCTIONS NO LONGER APPLY **
 
 We've been seeing some sites with Shibboleth authentication enabled have an issue where after logging in, they keep getting redirected and eventually see an error. The issue seems to come from an update to the simplesamlphp/saml2 library. Downgrading the version to 4.2.4 fixes the error. Do do that, from your project folder, run the command:
 
@@ -19,7 +33,7 @@ The Illinois Drupal Framework project has coordinated with the cPanel hosting te
 1. CD to your project directory _~/illinois_framework_
 1. SimpleSAMLPHP is already set up and configured in cPanel on web.illinois.edu. The command below tells composer where to find it.
         
-        composer config repositories.simplesamlphp '{"type": "path", "url": "/var/simplesamlphp-1.18"}'
+        composer config repositories.simplesamlphp '{"type": "path", "url": "/var/simplesamlphp-1.19"}'
 
 1. Run the below command to fetch the Drupal module simpleSAMLphp Authentication which lets Drupal talk to the local Shib installation
 

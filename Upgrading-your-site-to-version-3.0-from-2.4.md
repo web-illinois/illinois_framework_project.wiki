@@ -1,4 +1,5 @@
 # Steps to upgrade your site to version 3.0
+0. Make sure you have a backup of your site and (if possible) test this upgrade out on a non-production/dev site first.
 
 1. Start by making sure you're on the latest 2.4 release of the framework. If you're not on the latest 2.4 release, update your site one minor version at a time (e.g. 2.2 -> 2.3 -> 2.4) using the [upgrade instructions](https://github.com/web-illinois/illinois_framework_project/blob/1.x/README.md#updating-your-site).
 

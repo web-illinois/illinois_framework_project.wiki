@@ -10,12 +10,12 @@ chmod 755 ~/illinois_framework/docroot/sites/default
 
 3. Upgrade your framework to 3.0 by running the composer command:
 ```bash
-composer require web-illinois/illinois_framework_profile:^3.0 --update-no-dev -o -W
+COMPOSER_MEMORY_LIMIT=-1 composer require web-illinois/illinois_framework_profile:^3.0 --update-no-dev -o -W
 ```
 
 4. Upgrade the rest of your site's modules and dependencies using:
 ```bash
-composer update -W --no-dev -o
+COMPOSER_MEMORY_LIMIT=-1 composer update -W --no-dev -o
 ```
 
 5. After getting the latest updates, you'll want to run Drupal's database update by opening your browser and going to: `<yourSiteURL>/update.php`. 

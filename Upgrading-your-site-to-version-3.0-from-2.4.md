@@ -8,7 +8,7 @@
 chmod 755 ~/illinois_framework/docroot/sites/default
 ```
 
-3. Upgrade your framework to 3.0 by running the composer command:
+3. Upgrade your framework to 3.0 by running the composer command in the ~/illinois_framework directory:
 ```bash
 COMPOSER_MEMORY_LIMIT=-1 composer require web-illinois/illinois_framework_profile:^3.0 --update-no-dev -o -W
 ```

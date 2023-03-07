@@ -5,7 +5,7 @@
 
 2. Upgrade your framework to 3.0 by running the composer command:
 ```bash
-composer require web-illinois/illinois_framework_profile:^3.0 --no-dev -o -W
+composer require web-illinois/illinois_framework_profile:^3.0 --update-no-dev -o -W
 ```
 
 3. Upgrade the rest of your site's modules and dependencies using:

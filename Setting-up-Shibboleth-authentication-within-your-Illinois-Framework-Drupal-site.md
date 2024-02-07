@@ -1,7 +1,7 @@
 ## SimpleSAML PHP 1.19 update / PHP 8 - updated 10/13/22
-The release of PHP 8 required the update of SimpleSAMLPHP to version 1.19, which will require changes to the `~/illinois_framework/composer.json` file. First, the login loop error mentioned in the 1/12/22 update below is no longer required. Edit your `composer.json` and remove the line `simplesamlphp/saml2:4.2.4` under the `require` section.
+The release of PHP 8 required the update of SimpleSAMLPHP to version 1.19, which will require changes to the `~/illinois_framework/composer.json` file.
 
-Next, under the `repositories` section of your `composer.json`, you should see a line 
+Under the `repositories` section of your `composer.json`, you should see a line 
 
 `"url": "/var/simplesamlphp-1.18"`
 
@@ -14,13 +14,12 @@ Finally, save the changes to you `composer.json` and [update your website](https
 ## Auto redirect to login - updated 3/4/22
 The 2.1 release includes a plugin that will auto redirect users needing authentication to the login page.  Set this redirection to use the campus Shibboleth login, go to Admin Toolbar -> Configuration -> Basic site settings and update the "Path to user login form" field to "/saml_login". You go directly there using https://<your site>/admin/config/system/site-information.
 
-## Login Loop Error - updated 1/12/22
-** THESE INSTRUCTIONS NO LONGER APPLY **
+## Login Error - updated 2/7/24
 
-We've been seeing some sites with Shibboleth authentication enabled have an issue where after logging in, they keep getting redirected and eventually see an error. The issue seems to come from an update to the simplesamlphp/saml2 library. Downgrading the version to 4.2.4 fixes the error. Do do that, from your project folder, run the command:
+If you're seeing an error message when trying to log into your site, it appears that version `4.6.11` of the library `simplesamlphp/saml2` has an issue. Downgrading the version to 4.6.10 fixes the error. Do do that, from your project folder, run the command:
 
 ```bash
-composer require simplesamlphp/saml2:4.2.4
+composer require simplesamlphp/saml2:4.6.10
 ```
 
 Clear the cache on your site, and you should be able to log into your site again.
@@ -33,11 +32,11 @@ The Illinois Drupal Framework project has coordinated with the cPanel hosting te
 1. CD to your project directory _~/illinois_framework_
 1. SimpleSAMLPHP is already set up and configured in cPanel on web.illinois.edu. The command below tells composer where to find it.
         
-        composer config repositories.simplesamlphp '{"type": "path", "url": "/var/simplesamlphp-1.19"}'
+        composer config repositories.simplesamlphp '{"type": "path", "url": "/var/simplesamlphp-2.1.0"}'
 
 1. Run the below command to fetch the Drupal module simpleSAMLphp Authentication which lets Drupal talk to the local Shib installation
 
-        composer require drupal/simplesamlphp_auth:^3.2 -W
+        composer require drupal/simplesamlphp_auth:^4.0 -W
 
 1. Log into your framework site as an administrator
 1. From the admin toolbar, click on "Extend"

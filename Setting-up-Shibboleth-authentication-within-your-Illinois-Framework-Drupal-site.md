@@ -30,14 +30,15 @@ The Illinois Drupal Framework project has coordinated with the cPanel hosting te
 
 1. Open up a cPanel Terminal session or SSH into your site
 1. CD to your project directory _~/illinois_framework_
+1. Run the below command to fetch the Drupal module simpleSAMLphp Authentication
+
+        composer require drupal/simplesamlphp_auth:^4.0 -W
+
 1. SimpleSAMLPHP is already set up and configured in cPanel on web.illinois.edu. The command below tells composer where to find it.
         
         composer config repositories.simplesamlphp '{"type": "path", "url": "/var/simplesamlphp-2.1.0"}'
 
-1. Run the below command to fetch the Drupal module simpleSAMLphp Authentication which lets Drupal talk to the local Shib installation
-
-        composer require drupal/simplesamlphp_auth:^4.0 -W
-
+1. Next, run `composer update -W` so that composer will find and use the cPanel version
 1. Log into your framework site as an administrator
 1. From the admin toolbar, click on "Extend"
 1. Search for "Simplesaml" in the list of modules

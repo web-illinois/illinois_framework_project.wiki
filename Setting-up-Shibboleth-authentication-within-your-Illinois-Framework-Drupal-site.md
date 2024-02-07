@@ -1,3 +1,13 @@
+## Login Error - updated 2/7/24
+
+If you're seeing an error message when trying to log into your site, it appears that version `4.6.11` of the library `simplesamlphp/saml2` has an issue. Downgrading the version to 4.6.10 fixes the error. Do do that, from your project folder, run the command:
+
+```bash
+composer require simplesamlphp/saml2:4.6.10
+```
+
+Clear the cache on your site, and you should be able to log into your site again.
+
 ## SimpleSAML PHP 1.19 update / PHP 8 - updated 10/13/22
 The release of PHP 8 required the update of SimpleSAMLPHP to version 1.19, which will require changes to the `~/illinois_framework/composer.json` file.
 
@@ -13,16 +23,6 @@ Finally, save the changes to you `composer.json` and [update your website](https
 
 ## Auto redirect to login - updated 3/4/22
 The 2.1 release includes a plugin that will auto redirect users needing authentication to the login page.  Set this redirection to use the campus Shibboleth login, go to Admin Toolbar -> Configuration -> Basic site settings and update the "Path to user login form" field to "/saml_login". You go directly there using https://<your site>/admin/config/system/site-information.
-
-## Login Error - updated 2/7/24
-
-If you're seeing an error message when trying to log into your site, it appears that version `4.6.11` of the library `simplesamlphp/saml2` has an issue. Downgrading the version to 4.6.10 fixes the error. Do do that, from your project folder, run the command:
-
-```bash
-composer require simplesamlphp/saml2:4.6.10
-```
-
-Clear the cache on your site, and you should be able to log into your site again.
 
 ## Instructions to set up Shibboleth authentication
 

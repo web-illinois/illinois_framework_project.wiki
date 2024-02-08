@@ -1,12 +1,11 @@
 ## Before updating your site
 - **Make sure you have a backup of your site database and files.** If possible, test this upgrade out on a non-production/dev site first.
+- Make sure you're on version 3.2 of the ILFW. If you're not on the latest release, it's recommended you update your site one minor version at a time (e.g. 3.0 -> 3.1 -> 3.2) using the [upgrade instructions](https://github.com/web-illinois/illinois_framework_project/blob/1.x/README.md#updating-your-site).
 - Check that you're running PHP 8 under the Drupal status page at `/admin/reports/status`. The process below was tested using PHP 8.2
 
 # Steps to upgrade your site to version 4.0
 
 1. Log in to your site using the local `admin` account. If you don't know your admin account's password, you can use `drush upwd admin <password>` to change it. You need to be logged into the local admin account to be able to run the `./update.php` script later.
-
-2. Start by making sure you're on version 3.2 of the ILFW. If you're not on the latest release, it's recommended you update your site one minor version at a time (e.g. 3.0 -> 3.1 -> 3.2) using the [upgrade instructions](https://github.com/web-illinois/illinois_framework_project/blob/1.x/README.md#updating-your-site).
 
 3. (If your site uses Shibboleth login) There's currently a bug in the `simplesaml/saml2` package, and it needs to be set to version `4.6.10` for Shib authentication to work. If you have Shibboleth authentication enabled on your site, run the command below to set your version.
 

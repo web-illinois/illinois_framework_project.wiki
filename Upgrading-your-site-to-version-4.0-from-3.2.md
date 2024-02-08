@@ -1,5 +1,8 @@
+## Before updating your site
+- **Make sure you have a backup of your site database and files.** If possible, test this upgrade out on a non-production/dev site first.
+- Check that you're running PHP 8 under the Drupal status page at `/admin/reports/status`. The process below was tested using PHP 8.2
+
 # Steps to upgrade your site to version 4.0
-0. **Make sure you have a backup of your site database and files.** If possible, test this upgrade out on a non-production/dev site first.
 
 1. Log in to your site using the local `admin` account. If you don't know your admin account's password, you can use `drush upwd admin <password>` to change it. You need to be logged into the local admin account to be able to run the `./update.php` script later.
 

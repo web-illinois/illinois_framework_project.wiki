@@ -4,4 +4,34 @@
 - Check that you're running PHP 8 under the Drupal status page at `/admin/reports/status`. The process below was tested using PHP 8.3
 
 # Steps to upgrade your site to version 5.0
-- Coming soon...
+
+1. Open a terminal and `cd` into your the directory where the Illinois Drupal Framework is installed. In cPanel, it's typically installed at `~/illinois_framework`.
+
+2. There are a few modules that were removed in version 5.0 that you'll need to include in your site's composer.json file in order to upgrade. Start by running the composer command below to include the modules:
+
+        composer require drupal/bootstrap5 drupal/scss_compiler drupal/ckeditor drupal/video_embed_wysiwyg
+
+2. Upgrade your site to version 5.0 of the framework by running the composer command below in the ~/illinois_framework directory:
+
+        composer require web-illinois/illinois_framework_profile:^5.0
+
+3. Now, tell composer to update any other modules or components:
+
+        composer update -W
+
+4. Run through the normal Drupal update processes by running the following `drush` commands:
+
+        drush updb
+        drush cd-update
+        drush cr
+
+5. **Your site should now be upgraded!** Check on your site and see if it's working.
+
+6. After the upgrade is complete, there's some post-upgrade cleanup to remove the `bootstrap5` theme that's no longer used and modules that are no longer needed. Run the commands below to uninstall them from Drupal:
+
+        drush theme:uninstall bootstrap5
+        drush pmu scss_compiler ckeditor video_embed_wysiwyg video_embed_field
+
+7. Finally, remove the `bootstrap5` theme and the modules we installed in step 1 from your composer.json:
+
+        composer remove drupal/bootstrap5 drupal/scss_compiler drupal/ckeditor drupal/video_embed_wysiwyg

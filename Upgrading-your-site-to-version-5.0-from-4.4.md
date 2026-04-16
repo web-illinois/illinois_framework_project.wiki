@@ -13,7 +13,7 @@
 
 2. Upgrade your site to version 5.0 of the framework by running the composer command below in the ~/illinois_framework directory:
 
-        composer require web-illinois/illinois_framework_profile:^5.0
+        composer require web-illinois/illinois_framework_profile:^5.0 -W
 
 3. Now, tell composer to update any other modules or components:
 

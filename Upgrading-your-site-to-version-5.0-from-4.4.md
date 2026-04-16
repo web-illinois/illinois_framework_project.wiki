@@ -27,7 +27,7 @@
 
 5. **Your site should now be upgraded!** Check on your site and see if it's working.
 
-6. After the upgrade is complete, there's some post-upgrade cleanup to remove the `bootstrap5` theme that's no longer used and modules that are no longer needed. Run the commands below to uninstall them from Drupal:
+6. After the upgrade is complete, there are some post-upgrade cleanup steps needed to remove the `bootstrap5` theme that's no longer used and modules that are no longer needed. Run the commands below to uninstall them from Drupal:
 
         drush theme:uninstall bootstrap5
         drush pmu scss_compiler ckeditor video_embed_wysiwyg video_embed_field

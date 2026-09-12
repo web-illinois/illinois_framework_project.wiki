@@ -9,6 +9,7 @@ This is the backend documentation for the Illinois Drupal Framework
 
 ## Optional customizations
 * [[Add Shibboleth authentication|Setting-up-Shibboleth-authentication-within-your-Illinois-Framework-Drupal-site]]
+* [[Openid_Connect Setup|Openid-Configuration-Setup
 * [[Customize your Drupal install with custom code]]
 * [[Setup a local development environment]]
 

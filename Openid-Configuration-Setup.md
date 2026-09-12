@@ -9,7 +9,7 @@ There are two main components that must be configured for proper functioning of 
   - On the screen that follows (App Registration) the individual may choose to create a "New Registration" **OR** Edit an existing registration that has already been established. Exisiting registrations appear in the lower portion of the window.
 ![alt](url)
 
-This documentation provides instructions for setting the configuration of an existing or new registration. [Azure Portal Documentation](https://www.drupal.org/docs/extending-drupal/contributed-modules/contributed-module-documentation/openid-connect-microsoft-azure-active-directory-client/settings-in-azure-portal). Intruction 10. on this page is incorrect for our environment. At UIUC this instruction should be followed: _10\. In the menu on the left, under_ **_API Permissions_**_, add_ Microsoft Graph _-> "User.Read"._ (Do not use User.Read.All).
+This documentation provides instructions for setting the configuration of an existing or new registration. [Azure Portal Documentation](https://www.drupal.org/docs/extending-drupal/contributed-modules/contributed-module-documentation/openid-connect-microsoft-azure-active-directory-client/settings-in-azure-portal). Intruction _**10. on this page is incorrect for our environment. At UIUC this instruction should be followed: _10\. In the menu on the left, under_ **_API Permissions_**_, add_ Microsoft Graph _-> "User.Read"._ (Do not use User.Read.All).**_
 
 **Settings in OpenID Connect configuration in Drupal**
 

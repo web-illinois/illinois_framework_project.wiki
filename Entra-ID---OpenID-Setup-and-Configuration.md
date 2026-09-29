@@ -13,7 +13,7 @@ Follow these steps to configure single sign-on between Microsoft Entra ID (forme
 
 ---
 
-### Phase 1: Microsoft Entra ID (App Registration & Credentials)
+## Step 1: Microsoft Entra ID App Registration
 
 1. **Register the Application**
    * Go to the [Microsoft Entra admin center](https://entra.microsoft.com/) (or `portal.azure.com`).
@@ -48,7 +48,7 @@ Follow these steps to configure single sign-on between Microsoft Entra ID (forme
 
 ---
 
-### Phase 2: Drupal (Create Client & Identify Redirect URI)
+## Step 2: Drupal Configuration
 
 5. **Store the Secret in the Key Module**
    * In Drupal, go to **Configuration** > **System** > **Keys** (`/admin/config/system/keys`).
@@ -84,10 +84,10 @@ Follow these steps to configure single sign-on between Microsoft Entra ID (forme
 
 ---
 
-### Phase 3: Microsoft Entra ID (Authorize Redirect URI)
+## Step 3: Microsoft Entra ID Authorize Redirect URI
 
 8. **Add Platform & Redirect URI**
-   * Return to your App Registration in Microsoft Entra ID.
+   * Return to your App Registration in [Microsoft Entra ID](https://entra.microsoft.com/).
    * Click **Authentication** in the left menu.
    * Under **Platform configurations**, click **Add a platform** and select **Web**.
    * Under **Redirect URIs**, paste the URI copied in Step 7:
@@ -103,11 +103,11 @@ Follow these steps to configure single sign-on between Microsoft Entra ID (forme
 
 ---
 
-### Phase 4: Enable & Verify
+## Step 4: Enable & Verify
 
-9. **Enable Login Block / Option**
+9. **Enable Login**
    * In Drupal, go to **Configuration** > **People** > **OpenID Connect** > **Settings** tab.
-   * Ensure your newly created client is checked under login options and save.
+   * Under the setting **OpenID buttons display in user login form** select one of the options other than "Hidden". This will show a button on the `/user/login` page that will let people log in using Entra ID.
    * *(Optional)* Go to **Structure** > **Block layout** and place the **OpenID Connect login** block in your desired region.
 10. **Clear Cache & Test**
     * Run `drush cr` or clear Drupal caches via the admin interface.

@@ -1,6 +1,6 @@
 Follow these steps to configure single sign-on between Microsoft Entra ID (formerly Azure AD) and Drupal using the `openid_connect` and `openid_connect_windows_aad` modules. This workflow uses token-based claims (`upn` and `email`).
 
-**Important: You will need to be able to log into your site's local admin account to set up Entra ID login**
+**🚨 Important: You will need to be able to log into your site's local admin account to set up Entra ID login**
 
 ## Step 0: Add the `openid_connect_windows_aad` module to your site and enable it
 

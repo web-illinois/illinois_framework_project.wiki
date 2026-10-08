@@ -1,5 +1,6 @@
 ## Before updating your site
 - **Make sure you have a backup of your site database and files.** If possible, test this upgrade out on a non-production site first.
+- **Log in with the local admin account while performing the upgrade.**
 - **Make sure you're on version 5.2.2 of the IL Drupal Framework before upgrading.** If you're not on the latest 5.2 release, it's recommended you update your site one minor version at a time (e.g. 5.0 -> 5.1 -> 5.2) using the [upgrade instructions](https://github.com/web-illinois/illinois_framework_project/blob/1.x/README.md#updating-your-site).
 - Check that you're running at least PHP 8.3 under the Drupal status page at `/admin/reports/status`. The process below was tested using PHP 8.3
 - If you use the module `simplesamlphp_auth` to log into your site, the steps below will remove it from your site. After upgrading your site using the steps below, please follow the steps in our [Entra ID Setup Instructions](Entra-ID-Authentication-Setup-and-Configuration) to enable campus login. 

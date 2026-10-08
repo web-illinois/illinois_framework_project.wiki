@@ -10,31 +10,31 @@
 
 2. If they are enabled, uninstall the `simplesamlphp_auth` and `externalauth` modules in Drupal either through the admin interface or `drush`:
 
-        ./vendor/bin/drush pmu simplesamlphp_auth eternalauth
+       ./vendor/bin/drush pmu simplesamlphp_auth eternalauth
 
 2. Remove `simplesamlphp_auth` from your site's installation using `composer`:
 
-        composer remove drupal/simplesamlphp_auth
+       composer remove drupal/simplesamlphp_auth
 
 2. Upgrade your site to version 6.0 of the framework by running the composer command below in the ~/illinois_framework directory:
 
-        composer require web-illinois/illinois_framework_profile:^6.0 -W
+       composer require web-illinois/illinois_framework_profile:^6.0 -W
 
 3. Next, tell composer to update any other modules or components:
 
-        composer update -W
+       composer update -W
 
 4. Run through the normal Drupal update processes by running the following `drush` commands:
 
-        ./vendor/bin/drush updb
-        ./vendor/bin/drush cd-update
-        ./vendor/bin/drush cr
+       ./vendor/bin/drush updb
+       ./vendor/bin/drush cd-update
+       ./vendor/bin/drush cr
 
 5. **Your site should now be upgraded!** Check on your site and see if it's working.
 
 6. After the upgrade is complete, you should uninstall the `history` module since it is deprecated:
 
-        drush pmu history
+       ./vendor/bin/drush pmu history
 
 7. Finally, the **Hero Section** paragraph is no longer supported in the Illinois Drupal Framework. We recommend that you convert any hero section paragraphs on your site to a different paragraph type and delete the "Hero Section" paragraph from your website.
 

@@ -111,6 +111,9 @@ Follow these steps to configure single sign-on between Microsoft Entra ID (forme
    * In Drupal, go to **Configuration** > **People** > **OpenID Connect** > **Settings** tab.
    * Under the setting **OpenID buttons display in user login form** select one of the options other than "Hidden". This will show a button on the `/user/login` page that will let people log in using Entra ID.
    * *(Optional)* Go to **Structure** > **Block layout** and place the **OpenID Connect login** block in your desired region.
-10. **Clear Cache & Test**
+10. **(Optional) Enable auto login** - If you'd like to bypass the Drupal login page and have your users go directly to the Entra ID login, follow these steps:
+   * In Drupal, go to **Configuration** > **People** > **OpenID Connect** > **Settings** tab.
+   * Toggle on the **Autostart login process** setting.
+11. **Clear Cache & Test**
     * Run `drush cr` or clear Drupal caches via the admin interface.
     * Open an incognito/private browser window, navigate to `/user/login`, and click the login button to verify the complete authentication loop.

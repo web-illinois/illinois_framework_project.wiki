@@ -15,6 +15,4 @@ You will find information on how to set up and administer the Illinois Drupal Fr
 * [[How to install a new site to cPanel|Creating-a-cPanel-site-on-web.illinois.edu]]
 * [[How to update your code|]]
 
-## Optional customizations
-* [[Customize your Drupal install with custom code]]
 

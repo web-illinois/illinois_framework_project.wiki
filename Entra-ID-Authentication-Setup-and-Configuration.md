@@ -63,7 +63,7 @@ Follow these steps to configure single sign-on between Microsoft Entra ID (forme
    * Go to **Configuration** > **People** > **OpenID Connect** (`/admin/config/people/openid-connect`).
    * Click **Add OpenID Connect client** (or edit an existing one).
    * Select the **Microsoft Azure AD** / **Windows Azure Active Directory** plugin.
-   * Enter a descriptive **Name** and note the generated **Machine name** (e.g., `entra_id` or `drupal_webtheme_illinois_edu_eid`).
+   * Enter a descriptive **Name** and note the generated **Machine name** (e.g., `entra_id`).
    * Configure the settings:
      * **Client ID:** Paste the *Application (client) ID* from Step 2.
      * **Client secret:** Select the key created in Step 5.

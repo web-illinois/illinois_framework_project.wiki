@@ -6,11 +6,11 @@ Follow these steps to configure single sign-on between Microsoft Entra ID (forme
 
 1. Add the `openid_connect_windows_aad` module to your site using composer (it will also install the `openid_connect` module):
 
-        composer require 'drupal/openid_connect_windows_aad:^2.0@beta'
+       composer require 'drupal/openid_connect_windows_aad:^2.0@beta'
 
 1. Enable the module using Drush
 
-        drush en openid_connect_windows_aad
+       drush en openid_connect_windows_aad
 
 
 ---

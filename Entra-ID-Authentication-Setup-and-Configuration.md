@@ -30,7 +30,6 @@ Follow these steps to configure single sign-on between Microsoft Entra ID (forme
    * Click the **Endpoints** button in the top toolbar and copy:
      * **OAuth 2.0 authorization endpoint (v2.0)**
      * **OAuth 2.0 token endpoint (v2.0)**
-     * *(Optional)* **OAuth 2.0 logout endpoint (v2.0)**
 
 3. **Generate a Client Secret**
    * Go to **Certificates & secrets** > **Client secrets** tab > **New client secret**.
@@ -70,7 +69,7 @@ Follow these steps to configure single sign-on between Microsoft Entra ID (forme
      * **Allowed domains:** `https://login.microsoftonline.com`
      * **Authorization endpoint:** Paste the *OAuth 2.0 authorization endpoint (v2.0)*.
      * **Token endpoint:** Paste the *OAuth 2.0 token endpoint (v2.0)*.
-     * **End Session endpoint:** Paste the *OAuth 2.0 logout endpoint (v2.0)* (or leave blank).
+     * **End Session endpoint:** Enter `https://login.microsoftonline.com/<Directory-ID>/oauth2/v2.0/logout`. Replace `<Directory-ID>` with the **Directory ID** value on your app registration homepage. It should match the authorization and token endpoints above, but ending in `/logout` instead of `/authorize` or `/token`
      * **User info endpoint configuration:** Select **Alternate or no user endpoint**.
      * **Alternate UserInfo endpoint:** **Leave this field completely blank.**
      * **Use Graph API otherMails property for email address:** Set to **OFF / Unchecked**.

@@ -89,18 +89,13 @@ Follow these steps to configure single sign-on between Microsoft Entra ID (forme
 
 8. **Add Platform & Redirect URI**
    * Return to your App Registration in [Microsoft Entra ID](https://entra.microsoft.com/).
-   * Click **Authentication** in the left menu.
-   * Under **Platform configurations**, click **Add a platform** and select **Web**.
+   * Click **Authentication (Preview)** in the left menu.
+   * Under the **Redirect URI configuration** tab, click the **+ Add Redirect URI** button
+   * Select "Web" for the platform
    * Under **Redirect URIs**, paste the URI copied in Step 7:
      ```text
      https://<your-domain>/openid-connect/<client_machine_name>
      ```
-   * Under **Front-channel logout URL**, enter:
-     ```text
-     https://<your-domain>/openid-connect/<client_machine_name>/signout
-     ```
-   * Under **Implicit grant and hybrid flows**, check **ID tokens**.
-   * Click **Configure** / **Save**.
 
 ---
 

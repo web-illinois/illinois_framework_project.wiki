@@ -76,8 +76,8 @@ Follow these steps to configure single sign-on between Microsoft Entra ID (forme
      * **Subject key:** Set to `sub`.
    * Click **Save**.
 
-7. **Copy the Canonical Redirect URI**
-   * View the client edit page in Drupal. The canonical redirect URI is constructed as:
+7. **Copy the Redirect URL (Canonical Redirect URI)**
+   * View the client edit page in Drupal. https://<your-domain>/admin/config/people/openid-connect/<client_machine_name>/edit At the bottom of this page is a value labled "Redirect URL".  Another name for this is the canonical redirect URI and is constructed as:
      ```text
      https://<your-domain>/openid-connect/<client_machine_name>
      ```

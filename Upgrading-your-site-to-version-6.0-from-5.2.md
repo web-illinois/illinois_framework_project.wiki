@@ -37,6 +37,8 @@
 
        ./vendor/bin/drush pmu history
 
+6. If you uninstalled `simplesamlphp_auth` above, you can enable campus login to your site using the [Entra ID authentication setup instructions](https://github.com/web-illinois/illinois_framework_project/wiki/Entra-ID-Authentication-Setup-and-Configuration).
+
 7. Finally, the **Hero Section** paragraph is no longer supported in the Illinois Drupal Framework. We recommend that you convert any hero section paragraphs on your site to a different paragraph type and delete the "Hero Section" paragraph from your website.
 
 **Congrats, your now running version 6 of the Illinois Drupal Framework!**

@@ -11,7 +11,7 @@
 
 2. If they are enabled, uninstall the `simplesamlphp_auth` and `externalauth` modules in Drupal either through the admin interface or `drush`:
 
-       ./vendor/bin/drush pmu simplesamlphp_auth eternalauth
+       ./vendor/bin/drush pmu simplesamlphp_auth externalauth
 
 2. Remove `simplesamlphp_auth` from your site's installation using `composer`:
 
